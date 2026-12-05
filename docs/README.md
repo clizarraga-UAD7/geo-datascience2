@@ -25,6 +25,7 @@ Python is a widely used, open-source programming language. In Earth science, sci
  * [List of General Geo Data Science Applications](https://github.com/clizarraga-UAD7/geo-datascience2/blob/main/docs/geo-ds-reads.md)
  * [Introduction to Xarray](https://github.com/clizarraga-UAD7/geo-datascience2/blob/main/docs/intro-xarray.md)
  * [Cloud Native Data in Geosciences](https://github.com/clizarraga-UAD7/geo-datascience2/blob/main/docs/cloud-native-data.md)
+ * [NextGen Geospatial](https://github.com/ua-datalab/Geospatial_Workshops/wiki): AI & Cloud Tools for Geographic Analysis. Jeff Gillan. 
  
  ## Jupyter Notebook examples
  
@@ -42,8 +43,7 @@ Python is a widely used, open-source programming language. In Earth science, sci
  
 ***
 
-Updated: 02/13/2026
-
+Updated: 02/05/20261
 Carlos Lizárraga.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/CC_BY-NC-SA_icon_88x31.png"/> [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
